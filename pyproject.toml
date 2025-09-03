@@ -9,8 +9,10 @@ dependencies = [
     "autodistill-grounded-sam-2>=0.1.0",
     "autodistill-grounding-dino>=0.1.4",
     "sam-2",
+    "scikit-learn>=1.7.1",
     "torch>=2.8.0",
     "torchvision>=0.23.0",
+    "transformers==4.49.0",
 ]
 
 [tool.uv.sources]

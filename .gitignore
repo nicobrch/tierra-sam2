@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Videos, frames and datasets
+videos/
+frames/
+dataset/
